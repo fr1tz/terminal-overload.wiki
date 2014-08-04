@@ -1,6 +1,4 @@
-![Terminal Overload Logo](http://terminal-overload.org/images/logo_black.png)
-
-# Welcome to the Terminal Overload wiki.
+# Terminal Overload Wiki
 
 - [[FAQ]]
 - [[How to help?]]
