@@ -7,3 +7,4 @@
 - [[Player Guide]]
 - [[Server Admin Guide]]
 - [[Developer Guide]]
+   - [[Compiling The Engine]]
