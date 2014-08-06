@@ -8,4 +8,4 @@ If you like Terminal Overload, here are some ways to support the project:
 - If you run into a bug, take the time to file a bug report. See [[How To Report Bugs]].
 - Run your own Terminal Overload server. See the [[Server Admin Guide]].
 - You don't need to be a programmer or artist to help develop the game. See the [[Developer Guide]].
-- TODO
+- TODO: Add more ways to support the project
