@@ -1,7 +1,7 @@
 # Terminal Overload Wiki
 
 - [[FAQ]]
-- [[How to help?]]
+- [[Ways To Support The Project]]
 - [[Player Guide]]
 - [[Server Admin Guide]]
 - [[Developer Guide]]
