@@ -15,3 +15,4 @@
    - [[Contributing Sound Effects]]
    - [[Contributing Textures]]
    - [[Other Ways To Contribute]]
+- [[Style Guide]]
