@@ -12,6 +12,13 @@
 
 Terminal Overload is a continuation of [Revenge Of The Cats: Ethernet](http://ethernet.wasted.ch). Some of the features that make ROTC: Ethernet unique are explained in [the video for the "Resurrect Revenge Of The Cats: Ethernet As Open-Source Project" IndieGoGo campaign](http://youtu.be/SnRJbxadTO4?t=2m24s).
 
+*** 
+
+*Does Terminal Overload run on Mac OS X?*
+
+It might, but nobody knows for sure until someone with programming skills and access to an OSX system tries to build and run the game there.
+At the time of writing this (Sep. 7 2014), [fr1tz](https://github.com/fr1tz) is still the only one doing programming work on the game and he does not have access to an OSX system.
+
 ***
 
 *What licenses does Terminal Overload use?*
