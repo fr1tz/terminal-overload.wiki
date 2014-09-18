@@ -5,6 +5,7 @@
 - [[Player Guide]]
 - [[Server Admin Guide]]
 - [[Developer Guide]]
+   - [[Developer TODO List]]
    - [Official Torque3D Documentation](http://www.garagegames.com/products/torque-3d/documentation)
    - [[Compiling The Engine]]
    - [[Contributing Code]]
