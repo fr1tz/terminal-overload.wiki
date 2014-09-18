@@ -19,6 +19,18 @@ Task: **Create Capture The Flag game mode**
 
 Tackled by: fr1tz
 ***
+Task: **Create better player models**
+
+Requirements: Blender
+
+Tackled by: Nobody
+***
+Task: **Create better weapon models**
+
+Requirements: Blender
+
+Tackled by: Nobody
+***
 Task: **Fix input issues under Linux (see [Issue #10](https://github.com/fr1tz/terminal-overload/issues/10))**
 
 Requirements: Experience with C/C++, SDL2 and programming under Linux
