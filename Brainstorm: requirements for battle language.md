@@ -1,5 +1,6 @@
 # Battlefield relevant info
-_(that need to be expressed in a visual/auditive language)_
+..that need to be expressed in a visual/auditive language.  
+Some things might stay *hidden* for game play reasons.
 
 * player team
 * player state _(ether/"cat")_
