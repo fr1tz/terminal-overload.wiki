@@ -4,21 +4,22 @@ Some things might stay *hidden* for game play reasons.
 
 * player team
 * player state _(ether/"cat")_
+* player state _(walking/boarding)_
+* player position _(outside viewport)_
+* player jump height _(above ground)_
 * player "energy"
 * player "health"
-* player anchoring
+* player anchoring degree
 * player looking direction
 * player distance
 * player "locked" state
-* player walking/boarding state
-* player position outside viewport
 * weapon inaccuracy
-* weapon impulse amount
+* weapon impulse capability
 * weapon locking capability
 * zone occupation
 * zone height
 * (current zone recharging speed)
-* detonation impulse
+* detonation nature _(impulse/damage)_
 * detonation radius
 * detonation damage
 * detonation source
