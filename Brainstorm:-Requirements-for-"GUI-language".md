@@ -2,7 +2,7 @@
 _(that need to be expressed in a visual/auditive language)_
 
 * player team
-* player state (ether/"cat")
+* player state _(ether/"cat")_
 * player "energy"
 * player anchoring
 * player looking direction
@@ -21,6 +21,7 @@ _(that need to be expressed in a visual/auditive language)_
 * detonation damage
 * detonation source
 * health regain from damage dealing
+* bouncing effect _(momentum inversion)_
 
 # possible tools at hand
 
