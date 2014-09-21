@@ -1,7 +1,8 @@
-# Things that matter in the battlefield and may be codified into a visual/auditive language:
+# Battlefield relevant info
+_(that need to be expressed in a visual/auditive language)_
 
 * player team
-* player state (ether)
+* player state (ether/"cat")
 * player "energy"
 * player anchoring
 * player looking direction
