@@ -4,6 +4,7 @@ _(that need to be expressed in a visual/auditive language)_
 * player team
 * player state _(ether/"cat")_
 * player "energy"
+* player "health"
 * player anchoring
 * player looking direction
 * player distance
