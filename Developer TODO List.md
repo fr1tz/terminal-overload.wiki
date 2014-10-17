@@ -7,7 +7,7 @@ Task: **Recruit additional developers**
 
 Tackled by: Nobody
 ***
-Task: **Create player manual**
+Task: **Create game manual**
 
 Tackled by: Nobody
 ***
@@ -15,9 +15,13 @@ Task: **Create Ethernet game mode player tutorial**
 
 Tackled by: Nobody
 ***
+Task: **Create more and better maps**
+
+Tackled by: Nobody
+***
 Task: **Create Capture The Flag game mode**
 
-Tackled by: fr1tz
+Tackled by: Nobody
 ***
 Task: **Create better player models**
 
@@ -28,6 +32,10 @@ Tackled by: Nobody
 Task: **Create better weapon models**
 
 Requirements: Blender
+
+Tackled by: Nobody
+***
+Task: **Create a system for dynamic in-game music**
 
 Tackled by: Nobody
 ***
