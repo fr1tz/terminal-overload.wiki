@@ -5,7 +5,7 @@
 - [[Player Guide]]
 - [[Server Admin Guide]]
 - [[Contributor Guide]]
-   - [TODO](https://github.com/fr1tz/terminal-overload/issues)
+   - [Todo List](https://github.com/fr1tz/terminal-overload/issues)
    - [Official Torque3D Documentation](http://www.garagegames.com/products/torque-3d/documentation)
    - [[Compiling The Engine]]
    - [[Contributing Code]]
