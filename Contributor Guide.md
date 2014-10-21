@@ -2,7 +2,7 @@
 
 This page still needs to be completed, in the meantime, post to the [Forum](http://forum.freegamedev.net/viewforum.php?f=87) if you're interested in joining development.
 
-- [TODO](https://github.com/fr1tz/terminal-overload/issues)
+- [Todo List](https://github.com/fr1tz/terminal-overload/issues)
 - [Official Torque3D Documentation](http://www.garagegames.com/products/torque-3d/documentation)
 - [[Compiling The Engine]]
 - [[Contributing Code]]
