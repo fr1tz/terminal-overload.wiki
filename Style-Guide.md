@@ -1,11 +1,11 @@
 ***
 
 ###Look
-The overall look is **dark**, **digital**, **minimalistic**, **colorful** and **flat**.  
+The overall look is **dark**, **digital**, **minimalistic**, **colourful** and **flat**.  
 Main effects in use are **blur**, **flashing** and **transparency**.  
-Geometry is based on **rectangles** and  **squares**, not triangles or hexagons. _(Exception: disks & explosions are circular)_.  
+Geometry is _based_ on **rectangles** and  **squares**, not triangles or hexagons. _(Exception: disks & explosions are circular)_.  
 There are **no surface structures** like sand or rock.  
-There are **no analog elements** like smoke or gunfire-sound.  
+There are **no analogue elements** like smoke or gunfire-sound.  
 
 ***
 
