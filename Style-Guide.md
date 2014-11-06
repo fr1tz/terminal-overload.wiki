@@ -22,7 +22,7 @@ Avoid using many font-sizes.
 There are three main colors for team1, team2 + neutral.  
 Do not use 100% black.  
 ![](http://placehold.it/32/6199ff)  primary1 `6199ff` / 97-153-255  
-![](http://placehold.it/32/da8646)  primary2 `6199ff` / 218-134-70  
+![](http://placehold.it/32/da8646)  primary2 `da8646` / 218-134-70  
 ![](http://placehold.it/32/43877c)  primary3 `43877c` / 67-135-124  
 
 #####Secondary Colors
