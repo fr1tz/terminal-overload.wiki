@@ -31,7 +31,7 @@ Adaptation of primary colors for brighter/darker usecases.
 ![](http://placehold.it/32/24243b)  primary1_dark `24243b` / 36-36-59  
 ![](http://placehold.it/32/f9ff8e)  primary2_bright `f9ff8e` / 249-255-142  
 ![](http://placehold.it/32/342222)  primary2_dark `342222` / 52-34-34  
-![](http://placehold.it/32/0d1a17)  primary1_dark `0d1a17` / 13-26-23   
+![](http://placehold.it/32/0d1a17)  primary3_dark `0d1a17` / 13-26-23   
 
 #####Effect Colors
 Colors that may be used cautiously for effects and singals.  
